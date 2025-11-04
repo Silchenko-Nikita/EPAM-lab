@@ -1,0 +1,35 @@
+# === IntelliJ IDEA ===
+.idea/
+*.iml
+*.iws
+out/
+.idea_modules/
+.idea_workspace.xml
+.idea/**/workspace.xml
+.idea/**/tasks.xml
+.idea/**/usage.statistics.xml
+.idea/**/dictionaries
+
+# === OS ===
+.DS_Store
+Thumbs.db
+
+# === Build ===
+/target/
+/build/
+/bin/
+/dist/
+
+# === Maven ===
+.mvn/
+!.mvn/wrapper/maven-wrapper.jar
+dependency-reduced-pom.xml
+
+# === Logs ===
+*.log
+
+# === Lombok ===
+*.lombok.config
+
+# === IntelliJ JAR manifest temp ===
+*.jar.original

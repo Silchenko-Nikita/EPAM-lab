@@ -1,0 +1,17 @@
+package com.epam.filter;
+
+public class TransactionIdContext {
+    private static final ThreadLocal<String> transactionIdHolder = new ThreadLocal<>();
+
+    public static void set(String transactionId) {
+        transactionIdHolder.set(transactionId);
+    }
+
+    public static String get() {
+        return transactionIdHolder.get();
+    }
+
+    public static void clear() {
+        transactionIdHolder.remove();
+    }
+}

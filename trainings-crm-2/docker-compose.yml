@@ -1,0 +1,21 @@
+services:
+  mysql:
+    image: mysql:8.3
+    container_name: mysql-container
+    environment:
+      MYSQL_DATABASE: trainings
+      MYSQL_USER: sa
+      MYSQL_PASSWORD: sa_pass
+      MYSQL_ROOT_PASSWORD: root
+    ports:
+      - "3308:3306"
+    volumes:
+      - mysql_data:/var/lib/mysql
+    networks:
+      - trainings-net
+
+volumes:
+  mysql_data:
+
+networks:
+  trainings-net:
